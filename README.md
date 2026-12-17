@@ -15,9 +15,9 @@ That is what Tweeblad is made for. It opens on today's page, ready to type. Ther
 
 ### See it in 55 seconds
 
-[![Play the film: a phone call, a note and a task for tomorrow in Tweeblad](pictures/film.jpg)](Tweeblad.mp4)
+![A phone call in Tweeblad: open the appointment, write down what is said, and turn a line into a task for tomorrow](pictures/film.gif)
 
-Click the picture to play the film. It has captions and no sound.
+It has captions and no sound. You can also [download the film](../../raw/main/Tweeblad.mp4) in a sharper version.
 
 ## What you can do with it
 
