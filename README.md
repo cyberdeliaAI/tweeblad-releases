@@ -5,13 +5,19 @@
 <p align="center"><strong>Your day, on two pages.</strong><br>
 A personal agenda for the Mac that works like a paper one.</p>
 
-<p align="center"><a href="#download">Download</a> · <a href="#a-look-inside">A look inside</a> · <a href="#your-agenda-stays-yours">Privacy</a> · <a href="#good-to-know">Good to know</a></p>
+<p align="center"><a href="#download">Download</a> · <a href="#see-it-in-55-seconds">Film</a> · <a href="#a-look-inside">A look inside</a> · <a href="#your-agenda-stays-yours">Privacy</a> · <a href="#good-to-know">Good to know</a></p>
 
 ![Today in Tweeblad: the appointments of the day on the left, tasks and the day note on the right](pictures/today.jpg)
 
 The phone rings. You open the appointment, write down what is said, and turn one line into a task for tomorrow. When the same person calls again, you see at once what you agreed.
 
 That is what Tweeblad is made for. It opens on today's page, ready to type. There are no projects, folders, labels or templates to set up first.
+
+### See it in 55 seconds
+
+[![Play the film: a phone call, a note and a task for tomorrow in Tweeblad](pictures/film.jpg)](Tweeblad.mp4)
+
+Click the picture to play the film. It has captions and no sound.
 
 ## What you can do with it
 
