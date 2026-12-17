@@ -94,3 +94,9 @@ Tweeblad is small on purpose:
 - It is used and tested most on macOS 27 with Apple silicon. macOS 14 is allowed but has not been tested.
 
 The way of working is inspired by Lotus Organizer. The design and the code are its own. *Tweeblad* is Dutch for “two leaves”: the two pages of an open book.
+
+## License
+
+Tweeblad is free to use, at home and at work, on as many Macs as you like. It is not open source: please do not sell it, change it or offer it for download elsewhere. What you write is yours. The complete terms are in [License.txt](License.txt).
+
+Tweeblad contains parts made by others. [Third-Party Notices.txt](<Third-Party Notices.txt>) names them, with their licenses.
