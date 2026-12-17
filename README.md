@@ -66,7 +66,7 @@ Tweeblad does not encrypt the file. Anyone who can use your Mac account can read
 
 You need a Mac with Apple silicon or Intel, and macOS 14 or later.
 
-> **The first public version is on its way.** As soon as it is ready, it appears under [Releases](../../releases). Choose **Watch → Custom → Releases** at the top of this page if you want GitHub to tell you.
+**[Download the newest version](../../releases/latest)**
 
 1. Open [Releases](../../releases) and download `Tweeblad-…-macOS.zip` of the newest version.
 2. Open the ZIP and move *Tweeblad* to your *Applications* folder.
