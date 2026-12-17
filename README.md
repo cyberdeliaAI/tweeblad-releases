@@ -72,6 +72,12 @@ You need a Mac with Apple silicon or Intel, and macOS 14 or later.
 2. Open the ZIP and move *Tweeblad* to your *Applications* folder.
 3. Open Tweeblad and start typing. The complete guide is in the app, under **Help → Tweeblad Guide**.
 
+Or install it with [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask cyberdeliaAI/apps/tweeblad
+```
+
 Every version published here is signed with a Developer ID and checked by Apple.
 
 ### Updates
