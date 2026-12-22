@@ -59,8 +59,9 @@ All names and appointments in the pictures are invented.
 - **Works without internet.** Tweeblad only goes online by itself to look for a new version, and only if you allow it.
 - **Saved while you type.** If saving ever fails, Tweeblad tells you and keeps your text.
 - **A way back.** Tweeblad makes a checked copy on every day you use it. Deleted items can be restored.
+- **Also if your Mac is lost.** Choose an external disk or iCloud Drive once, and Tweeblad keeps those daily copies there too. One of them is enough to go on with on another Mac.
 
-Tweeblad does not encrypt the file. Anyone who can use your Mac account can read it, so turn on FileVault and keep a backup on another drive.
+Tweeblad does not encrypt the file or its copies. Anyone who can use your Mac account, or open the folder with the copies, can read them. Turn on FileVault, and keep the copies in a safe place.
 
 ## Download
 
