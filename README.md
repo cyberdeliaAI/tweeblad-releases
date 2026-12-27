@@ -5,7 +5,7 @@
 <p align="center"><strong>Your day, on two pages.</strong><br>
 A personal agenda for the Mac that works like a paper one.</p>
 
-<p align="center"><a href="#download">Download</a> · <a href="#see-it-in-55-seconds">Film</a> · <a href="#a-look-inside">A look inside</a> · <a href="#your-agenda-stays-yours">Privacy</a> · <a href="#good-to-know">Good to know</a></p>
+<p align="center"><a href="https://tweeblad.app/">Website</a> · <a href="#download">Download</a> · <a href="#see-it-in-55-seconds">Film</a> · <a href="#a-look-inside">A look inside</a> · <a href="#your-agenda-stays-yours">Privacy</a> · <a href="#good-to-know">Good to know</a></p>
 
 ![Today in Tweeblad: the appointments of the day on the left, tasks and the day note on the right](pictures/today.jpg)
 
